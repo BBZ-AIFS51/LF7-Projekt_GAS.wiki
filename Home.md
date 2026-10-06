@@ -17,7 +17,7 @@ und unscharf geschaltet wird mit einer PIN am 4x4-Keypad oder mit einer
 RFID-Karte. Ist die Anlage scharf, löst der Bewegungsmelder eine 30-sekündige
 Sirene aus. Das OLED zeigt nur Symbole: ein Herz (unscharf), einen Totenkopf
 (scharf) und einen blinkenden Totenkopf (Alarm). Karten werden direkt am Gerät
-angelernt, ganz ohne PC.
+angelernt, ganz ohne PC(Computer).
 
 Dieses Wiki ist die **Projektdokumentation**: Auftrag, Team, Planung, Kosten,
 Ablauf und Reflexion. Die technischen Details (Code, Verdrahtung, Gehäuse)
