@@ -1,31 +1,44 @@
-# 📋 Projektauftrag
+<!-- Diese Seite wird automatisch aus dem Ordner wiki/ im Repository erzeugt. Änderungen im Wiki-Editor werden beim nächsten Abgleich überschrieben. Bearbeiten: https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/wiki -->
+# 2 · 💡 Idee und Zielsetzung
 
-Worum es im Projekt geht, was gefordert war und was bewusst nicht dazugehört.
+Welches Problem das Projekt lösen soll, was die Anlage können muss und was
+bewusst nicht dazugehört.
 
-## Ausgangslage
+## Ausgangsidee
 
-> [!NOTE]
-> ✏️ **TODO (Team):** 2–3 Sätze zur Ausgangslage. Zum Beispiel: In welchem
-> Rahmen ist das Projekt entstanden (Lernfeld 7, Zeitraum, Gruppenarbeit)?
-> Welche Bauteile wurden gestellt, welche selbst besorgt? Warum habt ihr euch
-> für eine Alarmanlage entschieden?
-
-## Auftrag
-
-> [!NOTE]
-> ✏️ **TODO (Team):** Den Projektauftrag der Lehrkraft hier im Wortlaut
-> einfügen (falls es einen schriftlichen Auftrag gibt), als Zitat:
->
-> `> Auftragstext …`
+Ein Raum soll gegen unbefugtes Betreten gesichert werden, zum Beispiel ein
+Lager- oder Serverraum. Wer berechtigt ist, schaltet die Anlage an der Tür
+scharf, bevor er geht, und beim Zurückkommen wieder unscharf. Betritt jemand den
+Raum, während die Anlage scharf ist, gibt es lauten Alarm.
 
 **Unsere Projektidee in einem Satz:** Ein Mini-Sicherheitssystem für eine Tür,
 das sich per PIN oder RFID-Karte scharf und unscharf schalten lässt und bei
 Bewegung im Raum Alarm gibt.
 
+> [!NOTE]
+> ✏️ **TODO (Team):** 2–3 Sätze, warum ihr euch für eine Alarmanlage
+> entschieden habt und in welchem Rahmen das Projekt entstanden ist
+> (Gruppenarbeit, Zeitraum, welche Bauteile gestellt wurden). Gibt es einen
+> schriftlichen Auftrag der Lehrkraft, ihn hier als Zitat einfügen.
+
+## Zielsetzung
+
+Das Projekt soll zeigen, wie ein Mikrocontroller mehrere Sensoren und Aktoren zu
+einem zusammenhängenden System verbindet:
+
+- **Eingaben auswerten:** Tastenfeld, RFID-Karten und Bewegungsmelder werden
+  gleichzeitig abgefragt, ohne dass eine Eingabe die andere blockiert.
+- **Entscheiden:** Ein Zustandsautomat legt fest, wie die Anlage auf eine
+  Eingabe reagiert, je nachdem, ob sie gerade unscharf, scharf oder im Alarm ist.
+- **Rückmeldung geben:** Display und Buzzer zeigen jederzeit eindeutig, was
+  passiert, auch ohne Text (Symbole und unterschiedliche Töne).
+- **Sicher bedienen:** Die PIN ist beim Tippen nicht lesbar, und wer
+  wiederholt falsch rät, löst den Alarm aus.
+
 ## Anforderungen
 
 Die Muss-Anforderungen stammen aus unserer ersten Beschreibung des Systems
-([Entwicklungsverlauf, Prompt 1](Entwicklungsverlauf#-prompt-1--auftrag-komplette-firmware)).
+([Entwicklungsverlauf, Schritt 1](Entwicklungsverlauf#-schritt-1--auftrag-komplette-firmware)).
 Die Kann-Anforderungen sind im Lauf des Projekts dazugekommen, teils als
 Anregung der Lehrkraft.
 
@@ -63,7 +76,7 @@ Bewusst **nicht** Teil des Projekts:
 - keine Netzwerkanbindung, keine App, keine Benachrichtigung aufs Handy
 - keine Protokollierung, wer wann welche Karte benutzt hat
 - nur eine Berechtigungsstufe pro Karte (jede gespeicherte Karte darf scharf
-  und unscharf schalten), siehe [Entwicklungsverlauf, Prompt 5](Entwicklungsverlauf#-prompt-5--kollisionserkennung-und-rechtevergabe-bei-rfid)
+  und unscharf schalten), siehe [Entwicklungsverlauf, Schritt 5](Entwicklungsverlauf#-schritt-5--kollisionserkennung-und-rechtevergabe-bei-rfid)
 - keine Notstromversorgung, kein Sabotagekontakt am Gehäuse
 
 ## Rahmenbedingungen
@@ -74,3 +87,7 @@ Bewusst **nicht** Teil des Projekts:
 | **Anschlüsse** | Bis auf die serielle Schnittstelle sind alle Pins belegt, Erweiterungen (z. B. SD-Karte) passen nicht mehr |
 | **Umfang** | Schulprojekt: lieber wenige Funktionen, die sauber laufen |
 | **Zeitraum** | ✏️ TODO (Team): Projektstart und Abgabetermin eintragen |
+
+---
+
+<sub>← [1 Deckblatt](Home) · [3 Funktionsbeschreibung](Funktionsbeschreibung) →</sub>

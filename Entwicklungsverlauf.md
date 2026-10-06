@@ -1,18 +1,22 @@
+<!-- Diese Seite wird automatisch aus dem Ordner wiki/ im Repository erzeugt. Änderungen im Wiki-Editor werden beim nächsten Abgleich überschrieben. Bearbeiten: https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/wiki -->
 # 🧭 Entwicklungsverlauf
 
-Die Firmware, das 3D-Modell, das Gehäuse und diese Doku sind im Dialog mit dem
-KI-Assistenten **Claude Code** entstanden. Jeder Prompt und jede Antwort ist im
-Repository protokolliert. Diese Seite zeigt den Verlauf als Zeitleiste: pro
-Prompt, worum es ging und was dabei herauskam.
+<sub>Anhang</sub>
+
+Die Firmware, das 3D-Modell und das Gehäuse sind Schritt für Schritt entstanden,
+mit dem KI-Assistenten **Claude Code** als Hilfsmittel (siehe
+[KI-Einsatz](KI-Einsatz)). Diese Seite zeigt den Verlauf als Zeitleiste: pro
+Arbeitsschritt, was wir erreichen wollten oder welches Problem auftrat, und was
+dabei herauskam.
 
 > [!TIP]
-> Das vollständige Protokoll mit allen Antworten im Wortlaut steht in
+> Das ausführliche Arbeitsprotokoll liegt im Repository unter
 > [MDs/entwicklungsverlauf.md](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md).
 > Unter jeder Karte führt ein Link direkt zum passenden Eintrag.
 
-| **17** | **6** | **3** | **2** |
+| **19** | **6** | **3** | **2** |
 |:---:|:---:|:---:|:---:|
-| Prompts | Sitzungen | Fehler gefunden und behoben | Anregungen der Lehrkraft umgesetzt |
+| Arbeitsschritte | Sitzungen | Fehler gefunden und behoben | Anregungen der Lehrkraft umgesetzt |
 
 ## Überblick
 
@@ -20,54 +24,58 @@ Prompt, worum es ging und was dabei herauskam.
 
 ```mermaid
 timeline
-    title Projekt GAS – Prompts nach Sitzung
+    title Projekt GAS – Arbeitsschritte nach Sitzung
     section Firmware
-        ab 08.09. : P1 Komplette Firmware
-                  : P2 Display zeigt Pixelmüll
-                  : P3 Dokumentation
-                  : P4 Neustarts und Speicher
-                  : P5 RFID-Begriffe erklärt
-                  : P6 Admin-Menü für Karten
-        22.09. : P7 RFID-Reset
+        ab 08.09. : S1 Komplette Firmware
+                  : S2 Display zeigt Pixelmüll
+                  : S3 Dokumentation
+                  : S4 Neustarts und Speicher
+                  : S5 RFID-Begriffe erklärt
+                  : S6 Admin-Menü für Karten
+        22.09. : S7 RFID-Reset
     section Darstellung und Gehäuse
-        23.09. : P8 README und 3D-Modell
-               : P9 Alles auf Englisch
-               : P10 Gehäuse-Entwurf
-        29.09. : P11 Sensor-Keil 30 Grad
-               : P12 Sensor-Keil 60 Grad
-        30.09. : P13 Gehäuse im 3D-Modell
-               : P14 Banner mit Gehäuse
-               : P15 Holo-Look
+        23.09. : S8 README und 3D-Modell
+               : S9 Alles auf Englisch
+               : S10 Gehäuse-Entwurf
+        29.09. : S11 Sensor-Keil 30 Grad
+               : S12 Sensor-Keil 60 Grad
+        30.09. : S13 Gehäuse im 3D-Modell
+               : S14 Banner mit Gehäuse
+               : S15 Holo-Look
     section Feinschliff
-        06.10. : P16 Bugfix Alarm
-               : P17 Projekt-Wiki
+        06.10. : S16 Bugfix Alarm
+               : S17 Projekt-Wiki
+               : S18 Doku nach Vorgaben
+               : S19 Wiki automatisch
 ```
 
-### Wie die Prompts aufeinander aufbauen
+### Wie die Schritte aufeinander aufbauen
 
-Kaum ein Prompt steht für sich. Meist hat ein Ergebnis die nächste Frage
+Kaum ein Schritt steht für sich. Meist hat ein Ergebnis die nächste Frage
 ausgelöst: ein Fehler beim Testen, eine Anregung der Lehrkraft oder eine neue
 Idee.
 
 ```mermaid
 flowchart LR
-    P1["💻 P1<br/>Firmware"]
-    P2["🐞 P2<br/>Pixelmüll"]
-    P3["📝 P3<br/>Protokoll"]
-    P4["🐞 P4<br/>Neustarts"]
-    P5["💡 P5<br/>RFID-Begriffe"]
-    P6["💻 P6<br/>Admin-Menü"]
-    P7["💻 P7<br/>RFID-Reset"]
-    P8["🎨 P8<br/>README + 3D"]
-    P9["🎨 P9<br/>Englisch"]
-    P10["📦 P10<br/>Gehäuse"]
-    P11["📦 P11<br/>Keil 30°"]
-    P12["📦 P12<br/>Keil 60°"]
-    P13["🎨 P13<br/>Gehäuse im 3D"]
-    P14["🎨 P14<br/>Banner"]
-    P15["🎨 P15<br/>Holo-Look"]
-    P16["🐞 P16<br/>Bugfix Alarm"]
-    P17["📝 P17<br/>Wiki"]
+    P1["💻 S1<br/>Firmware"]
+    P2["🐞 S2<br/>Pixelmüll"]
+    P3["📝 S3<br/>Protokoll"]
+    P4["🐞 S4<br/>Neustarts"]
+    P5["💡 S5<br/>RFID-Begriffe"]
+    P6["💻 S6<br/>Admin-Menü"]
+    P7["💻 S7<br/>RFID-Reset"]
+    P8["🎨 S8<br/>README + 3D"]
+    P9["🎨 S9<br/>Englisch"]
+    P10["📦 S10<br/>Gehäuse"]
+    P11["📦 S11<br/>Keil 30°"]
+    P12["📦 S12<br/>Keil 60°"]
+    P13["🎨 S13<br/>Gehäuse im 3D"]
+    P14["🎨 S14<br/>Banner"]
+    P15["🎨 S15<br/>Holo-Look"]
+    P16["🐞 S16<br/>Bugfix Alarm"]
+    P17["📝 S17<br/>Wiki"]
+    P18["📝 S18<br/>Vorgaben"]
+    P19["📝 S19<br/>Wiki-Workflow"]
 
     P1 -- "Test am Gerät" --> P2 -- "zu wenig SRAM" --> P4
     P1 -. "Lehrkraft" .-> P5 --> P6
@@ -78,6 +86,8 @@ flowchart LR
     P10 --> P11 --> P12 --> P13
     P13 --> P14 --> P15
     P3 --> P17
+    P17 -. "Lehrkraft" .-> P18
+    P18 --> P19
 
     classDef fw fill:#d0e7ff,stroke:#0969da,color:#0a3069
     classDef bug fill:#ffd8d3,stroke:#cf222e,color:#82071e
@@ -90,10 +100,10 @@ flowchart LR
     class P5 info
     class P8,P9,P13,P14,P15 vis
     class P10,P11,P12 box
-    class P3,P17 doc
+    class P3,P17,P18,P19 doc
 ```
 
-<sub>Durchgezogene Pfeile: Ergebnis führt direkt zum nächsten Prompt · gestrichelt: Anregung der Lehrkraft</sub>
+<sub>Durchgezogene Pfeile: Ergebnis führt direkt zum nächsten Schritt · gestrichelt: Anregung der Lehrkraft</sub>
 
 ### Themenbereiche
 
@@ -101,14 +111,14 @@ flowchart LR
 <tr>
 <td width="55%">
 
-| | Bereich | Prompts |
+| | Bereich | Schritte |
 |:---:|---|---|
 | 💻 | Firmware-Funktionen | 1, 6, 7 |
 | 🐞 | Fehlerbehebung | 2, 4, 16 |
 | 💡 | Erklärung / Wissen | 5 |
 | 🎨 | Darstellung (README, 3D-Modell, Grafiken) | 8, 9, 13, 14, 15 |
 | 📦 | Gehäuse | 10, 11, 12 |
-| 📝 | Dokumentation | 3, 17 |
+| 📝 | Dokumentation | 3, 17, 18, 19 |
 
 </td>
 <td width="45%">
@@ -120,7 +130,7 @@ pie
     "Erklärung" : 1
     "Darstellung" : 5
     "Gehäuse" : 3
-    "Dokumentation" : 2
+    "Dokumentation" : 4
 ```
 
 </td>
@@ -131,36 +141,11 @@ pie
 
 ## 📆 Ab 08.09.2026 · Die Firmware entsteht
 
-<sub>Die Prompts 1–6 sind im Protokoll nicht einzeln datiert. Sie liegen zwischen der ersten Sitzung am 08.09. und dem 22.09.</sub>
+<sub>Die Schritte 1–6 sind im Protokoll nicht einzeln datiert. Sie liegen zwischen der ersten Sitzung am 08.09. und dem 22.09.</sub>
 
-### 💻 Prompt 1 — Auftrag: komplette Firmware
+### 💻 Schritt 1 — Auftrag: komplette Firmware
 
 **Wir wollten:** die komplette Firmware für unser Mini-Sicherheitssystem, mit PIN, Totenkopf und Herz, Tönen und 30-Sekunden-Alarm.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Use @CLAUDE.md und @MDs/aufbau.md.
->
-> Programmiere den kompletten Code für unser Projekt.
->
-> Was wir wollen: Ein mini Sicherheitssystem/Doorlock/Access Lock.
-> Der Buzzer soll einen Alarmton abspielen, wenn der Motion sensor ausgelöst
-> ist. Man soll die Alarmanlage mit einem Pin (später auch mit rfid, aber das
-> ist nur eine Idee für ein feature wenn alles läuft) entschärfen können und
-> auch wieder mit dem Pin scharf schalten können. Das Display soll im scharfen
-> zustand einen Totenkopf anzeigen, wenn man Pin eingibt sollen anstelle des
-> Pins nur Sternchen "*" angezeigt werden, die Eingabe des Pins soll man mit
-> "#" bestätigen können. Bei richtigem Pin soll ein heller angenehmer
-> Bestätigungston kommen, Bei Falsch eingabe ein Rauer längerer Ton (3sek).
-> Bei 3 facher fehleingabe soll der Alarm der Anlage ertönen.
-> Im Entsperrten zustand soll das Display ein Herz anzeigen.
->
-> Im Unscharfen zustand soll der Motion Sensor natürlich keinen Alarm auslösen,
-> nur wenn die Anlage scharf ist.
-> Der Alarm soll extrem laut und schrill sein, er soll 30 sekunden dauern.
-
-</details>
 
 **Ergebnis**
 - Zustandsautomat: Unscharf → Ausgangsverzögerung → Scharf → Alarm
@@ -173,29 +158,9 @@ pie
 
 <sub>📄 [`alarm_system.ino`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/Code/alarm_system/alarm_system.ino) · 🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#1-prompt--auftrag-komplette-firmware)</sub>
 
-### 🐞 Prompt 2 — Display zeigt Pixelmüll
+### 🐞 Schritt 2 — Display zeigt Pixelmüll
 
 **Problem:** Das Display zeigt weder Herz noch Totenkopf, nur der Sekunden-Countdown ist zu erahnen.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Das Display bugt ein wenig, es zeigt weder das herz, noch einen totenkopf
-> oder ähnliches an. Auch der Code etc. wird nicht richtig angezeigt. man kann
-> die sekundne timer erahnen, aber das wars. Das display hat diese specs:
->
-> - Module dimensions: 36 mm x 34 mm x 3 mm
-> - Dot Matrix: 128 x 64
-> - Pixel size: 0.21 mm × 0.21 mm
-> - Pixel pitch: 0.23 mm × 0.23 mm
-> - Display Mode: Passive Matrix
-> - Duty: 1/64 Duty
-> - Display Color: Blue
-> - Interface: I2C
-> - Power consumption: Less then 11mA
-> - Size: 1.3 inch
-
-</details>
 
 **Ergebnis**
 - **Ursache:** zu wenig Arbeitsspeicher. Der Uno hat 2048 Byte, das Display belegt allein 1024. Der Stack lief in den Display-Puffer.
@@ -204,51 +169,18 @@ pie
 
 <sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#2-prompt--display-zeigt-pixelmüll)</sub>
 
-### 📝 Prompt 3 — Dokumentation
+### 📝 Schritt 3 — Dokumentation
 
-**Wir wollten:** alle Prompts und Antworten als Dokumentation festhalten.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Packe alle Prompts von mir und deine antworten in einer .md datei. wir
-> brauchen das als dokumentation
-
-</details>
+**Wir wollten:** alle Arbeitsschritte und Ergebnisse als Protokoll festhalten.
 
 **Ergebnis**
 - Das Protokoll [`entwicklungsverlauf.md`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md). Es wird seitdem bei jeder Änderung fortgeschrieben und ist die Grundlage dieser Seite.
 
 <sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#3-prompt--dokumentation)</sub>
 
-### 🐞 Prompt 4 — Neustarts beim Scharfschalten, Text soll weg
+### 🐞 Schritt 4 — Neustarts beim Scharfschalten, Text soll weg
 
 **Problem:** Nach einmal Scharf- und Unscharfschalten wird die richtige PIN als falsch erkannt. Außerdem soll das Display nur Symbole zeigen, und der Countdown ist abgeschnitten.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Funktioniert soweit.
->
-> 1. Sehr oft, nachdem es einmal armed und disarmed wurde kann man es nicht
->    erneut armen. Es zeigt im serial pin wrong an obwohl dieser richtig
->    eingegeben wurde:
->
->    ```
->    free SRAM: 205
->    [PIN] wrong 1
->    [PIN] correct
->    [STATE] arming - exit de=== Alarm system ready (disarmed) ===
->    PIN + '#' arms / disarms, '*' clears the entry.
->    free SRAM: 205
->    [PIN] wrong 1
->    ```
->
-> 2. Entferne den Text bei den Symbolen, es soll nur Totenkopf oder Herz ohne
->    Text angezeigt werden. Der Sekundentimer ist etwas zu groß, die hälfte der
->    Zahl verschwindet weil es über den display rand hinaus geht.
-
-</details>
 
 **Ergebnis**
 - **Diagnose aus unserem Log:** Die Zeile bricht mitten im Wort ab, danach erscheint wieder der Startbildschirm. Der Arduino startet also neu, weil nur 205 Byte SRAM frei sind.
@@ -257,17 +189,9 @@ pie
 
 <sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#4-prompt--resets-beim-scharfschalten-text-soll-weg)</sub>
 
-### 💡 Prompt 5 — Kollisionserkennung und Rechtevergabe bei RFID
+### 💡 Schritt 5 — Kollisionserkennung und Rechtevergabe bei RFID
 
 **Frage:** Was meint unsere Lehrerin mit „Kollisionserkennung“ und „Rechtevergabe“ bei RFID?
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Erkläre uns was unsere Lehrerin mit Kollisionserkennung und Rechtevergabe im
-> bezug auf RFID meint
-
-</details>
 
 **Ergebnis**
 
@@ -276,21 +200,13 @@ pie
 | **Kollisionserkennung** | Protokoll (ISO 14443A): Liegen mehrere Karten im Feld, fragt der Leser die UID Bit für Bit ab, bis genau eine Karte übrig bleibt | erledigt die MFRC522-Library, `PICC_HaltA()` schickt die gelesene Karte schlafen |
 | **Rechtevergabe** | Anwendung: Wer darf was? | damals nur eine feste Liste erlaubter Karten im Code |
 
-Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
+Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte in Schritt 6.
 
 <sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#5-prompt--kollisionserkennung-und-rechtevergabe-bei-rfid)</sub>
 
-### 💻 Prompt 6 — Rechtevergabe umsetzen: Karten außerhalb des Codes verwalten
+### 💻 Schritt 6 — Rechtevergabe umsetzen: Karten außerhalb des Codes verwalten
 
 **Wir wollten:** Karten hinzufügen und sperren können, ohne den Code zu ändern. Erst planen, dann umsetzen.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Thema Rechtevergabe. Man soll die uids außerhalb des Codes verändern, bzw.
-> sperren oder hinzufügen können. Wie könnte man das lösen. Plane erst
-
-</details>
 
 **Ergebnis**
 - 💬 **Rückfrage der KI** zur Bedienung. Unsere Entscheidung: nur über Keypad und Display (kein PC), Löschen statt Sperrliste
@@ -304,19 +220,9 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
 
 ## 📆 22.09.2026 · RFID-Reset
 
-### 💻 Prompt 7 — RFID-Reset
+### 💻 Schritt 7 — RFID-Reset
 
 **Anlass:** Die Lehrerin hat bei einer anderen Gruppe angemerkt, dass sich das RFID-Modul aufhängen kann.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Unsere Lehrerin hat bei einer anderen Gruppe angemerkt, dass sie keinen
-> RFID-Reset haben, da sich das RFID-Modul wohl öfters mal aufhängen kann.
-> Wie könnten wir sowas bei uns einbauen, bzw. ist das überhaupt nötig? Falls
-> ja könnte man da ja auch z. B. den Buchstaben B beim Tastenfeld setzen.
-
-</details>
 
 **Ergebnis**
 - 💬 **Rückfrage der KI:** manuell, automatisch oder gar nicht? Unsere Entscheidung: nur manuell
@@ -332,21 +238,9 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
 
 ## 📆 23.09.2026 · README, 3D-Modell und Gehäuse
 
-### 🎨 Prompt 8 — 3D-Animationen und neue README
+### 🎨 Schritt 8 — 3D-Animationen und neue README
 
 **Anlass:** Das Repository einer befreundeten Gruppe ([LF7-MiniCasino](https://github.com/BBZ-AIFS51/LF7-MiniCasino)) hatte animierte 3D-Grafiken. So etwas wollten wir auch.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Schaue dir dieses Github Repo von einem freund an:
-> https://github.com/BBZ-AIFS51/LF7-MiniCasino
->
-> Ich möchte das in dem Github repo von diesem Projekt auch so coole 3d
-> animationen wie bei denen sind. Verwende dafür unsere dokumentation. Dabei
-> kannst du Auch gleich die README unseres Projekts einmal komplett überarbeiten
-
-</details>
 
 **Ergebnis**
 - Drei animierte SVG-Grafiken für die README: Banner, Zustandsautomat, Verdrahtung
@@ -357,18 +251,9 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
 
 <sub>▶ [3D-Modell öffnen](https://bbz-aifs51.github.io/LF7-Projekt_GAS/) · 🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#8-prompt--3d-animationen-und-neue-readme-23092026)</sub>
 
-### 🎨 Prompt 9 — README, Grafiken und 3D-Modell auf Englisch
+### 🎨 Schritt 9 — README, Grafiken und 3D-Modell auf Englisch
 
 **Wir wollten:** README und 3D-Modell auf Englisch, damit das Repository auch international verständlich ist.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Ändere die Readme auf englisch
->
-> Ja stelle auch den viewer auf englisch um und pushe alles dann
-
-</details>
 
 **Ergebnis**
 - README, alle drei SVG-Grafiken und die komplette Oberfläche des 3D-Modells übersetzt
@@ -376,25 +261,9 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
 
 <sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#9-prompt--readme-grafiken-und-viewer-auf-englisch-23092026)</sub>
 
-### 📦 Prompt 10 — Gehäuse für den 3D-Druck
+### 📦 Schritt 10 — Gehäuse für den 3D-Druck
 
 **Wir wollten:** ein Gehäuse für den 3D-Druck, ohne Vorerfahrung. Der Bewegungsmelder muss auf der anderen Seite der Tür sitzen, damit er nicht schon beim Entsperren auslöst.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Plane und entwerfe ein Gehäuse. Das Gehäuse soll 3D gedruckt werden. Ich habe
-> 0 Erfahrung was sowas angeht.
->
-> Wichtig ist, dass der Bewegungssensor auf der anderen seite sein muss, also
-> quasi ist alles vorne an einer tür/Türrahmen und auch der anderen seite ist
-> der bewegungssensor, sodass er halt erst was erkennt wenn man den raum
-> betritt und nicht auslöst wenn man nur an den türrahmen rantritt um es zu
-> entsperren.
->
-> Plane erst das Gehäuse, dann entwerfe es
-
-</details>
 
 **Ergebnis**
 - **Zwei Gehäuse, ein Kabel:** Bedienteil außen (90 × 176 × 45 mm), Sensorteil innen. Der Bewegungsmelder sieht nicht durch die Wand.
@@ -410,19 +279,9 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
 
 ## 📆 29.09.2026 · Der Sensor dreht sich zur Tür
 
-### 📦 Prompt 11 — Sensor schräg zur Tür
+### 📦 Schritt 11 — Sensor schräg zur Tür
 
 **Wir wollten:** Der Sensor soll leicht angewinkelt sitzen und den ganzen Eingang abdecken.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Passe montage.svg so an, dass der Sensor den Eingang abschirmt (grob im
-> Bild angezeichnet). Passe außerdem sensor.png und die 3D-Dateien so an,
-> dass der Sensor ein wenig angewinkelt an der Wand sitzt, sodass er den
-> kompletten Eingang abschirmt.
-
-</details>
 
 **Ergebnis**
 - Neues Druckteil: **Keil mit 30°**, auf den das Sensorteil geschraubt wird
@@ -430,17 +289,9 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
 
 <sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#11-prompt--sensor-schräg-zur-tür-29092026)</sub>
 
-### 📦 Prompt 12 — Sensor noch stärker zur Tür
+### 📦 Schritt 12 — Sensor noch stärker zur Tür
 
 **Wir wollten:** noch mehr Abdeckung der Tür. Der Erfassungsbereich soll sich stark mit der Wand überschneiden.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Noch mehr die Tür abdecken, sodass sich der Sensorbereich stark mit der
-> Wand überschneidet.
-
-</details>
 
 **Ergebnis**
 - Keil von 30° auf **60°**. Die türseitige Kante des Erfassungsbereichs läuft jetzt ca. 25° in die Wand hinein.
@@ -458,20 +309,9 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
 
 ## 📆 30.09.2026 · Das Gehäuse kommt ins 3D-Modell
 
-### 🎨 Prompt 13 — Vorschaubilder, Gehäuse im 3D-Modell, Social Preview
+### 🎨 Schritt 13 — Vorschaubilder, Gehäuse im 3D-Modell, Social Preview
 
 **Wir wollten:** schönere Vorschaubilder, das Gehäuse im 3D-Modell (durchsichtig oder umschaltbar) und ein Vorschaubild für GitHub.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> 1. Überarbeite Optisch nochmal die Vorschauen für das 3D-Druck Modell.
-> 2. Ergänze beim 3D-Modell im Browser noch einen Tab, in welchem das ganze
->    nicht nur lose da liegt, sondern auch im Gehäuse ist. Das Gehäuse soll bei
->    diesem Modell dann quasi durchsichtig oder umschaltbar sein
-> 3. Erstelle ein Passendes Social Media Preview nach den vorgaben von gitbhub
-
-</details>
 
 **Ergebnis**
 - Neuer Tab **Enclosure** im 3D-Modell, gebaut aus den echten STL-Dateien. Das Gehäuse lässt sich massiv, durchsichtig oder ausgeblendet zeigen und aufklappen.
@@ -480,17 +320,9 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
 
 <sub>▶ [Enclosure-Tab öffnen](https://bbz-aifs51.github.io/LF7-Projekt_GAS/#enclosure) · 🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#13-prompt--vorschaubilder-gehäuse-im-3d-viewer-social-preview-30092026)</sub>
 
-### 🎨 Prompt 14 — Banner und Social Preview mit Gehäuse
+### 🎨 Schritt 14 — Banner und Social Preview mit Gehäuse
 
 **Wir wollten:** Auch Banner und Social Preview sollen das Gerät im Gehäuse zeigen.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> dann aktualisiere auch docs/banner.svg, sodass auch dort sowie auf dem social
-> preview banner das ganze im gehäuse drauf ist
-
-</details>
 
 **Ergebnis**
 - Das Banner zeigt das Bedienteil im Gehäuse und daneben das Sensorteil auf dem Keil, die Animation läuft wie vorher
@@ -498,17 +330,9 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
 
 <sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#14-prompt--banner-und-social-preview-mit-gehäuse-30092026)</sub>
 
-### 🎨 Prompt 15 — Holo-Look für Banner und Social Preview
+### 🎨 Schritt 15 — Holo-Look für Banner und Social Preview
 
 **Wir wollten:** das Gehäuse durchsichtig zeigen, wie im X-ray-Modus des 3D-Modells.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Mace es so im holo look, also durchsichtig wie auf dem social preview
-> *(dazu ein Screenshot des Social Preview mit dem durchsichtigen X-ray-Gehäuse)*
-
-</details>
 
 **Ergebnis**
 - Das Banner ist jetzt ein Render aus dem 3D-Modell mit durchsichtigem Gehäuse. Die Animation liegt als eigene Ebene passgenau darüber.
@@ -522,22 +346,9 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
 
 ## 📆 06.10.2026 · Feinschliff und Wiki
 
-### 🐞 Prompt 16 — Falsche Eingabe bricht den Alarm ab
+### 🐞 Schritt 16 — Falsche Eingabe bricht den Alarm ab
 
 **Problem:** Gibt man während des Alarms eine falsche PIN ein oder hält eine falsche Karte vor, kommt kurz der Fehlerton, danach ist die Sirene aus.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Wenn der Alarm ausgelöst wurde und man einen Falschen Code oder Falsche
-> karte eingibt. Dann geht kurz der Buzzer mit dem "Falsch" Ton, der alarm
-> geht aber nicht weiter danach.
->
-> Der Alarm soll während die Anlage ausgelöst ist natürlich nicht unterbrochen
-> oder abgebrochen werden können, außer durch die eingabe des richtigen
-> Codes/Karte
-
-</details>
 
 **Ergebnis**
 - **Ursache:** Der Fehlerton hat die Sirene ersetzt. Nach seinem Ende war Stille, obwohl die Anlage noch im Alarm war.
@@ -549,24 +360,9 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
 
 <sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#16-prompt--falsche-eingabe-bricht-den-alarm-ab-06102026)</sub>
 
-### 📝 Prompt 17 — Projekt-Wiki
+### 📝 Schritt 17 — Projekt-Wiki
 
 **Wir wollten:** die Wiki-Seite des Repositorys sinnvoll nutzen: erst Vorschläge, dann ein Plan, dann die Umsetzung als saubere Projektdokumentation.
-
-<details>
-<summary>📝 Prompt im Wortlaut</summary>
-
-> Wiki page ist erstellt. Tob dich aus.
->
-> Plane erst genau was du reinpacken willst, damit nichts vergessen wird.
-> Packe platzhalter für dinge rein die wir später reinschreiben sollen. Halte
-> dich an die vorgaben der claude.md im repository.
->
-> Die Reflexion schreiben wir später, packe einen platzhalter rein
-> Der Entwicklungsverlauf aus entwicklungsverlauf.md ist wichtig. Er soll schön
-> visualisiert in der Wiki auftauchen.
-
-</details>
 
 **Ergebnis**
 - Dieses Wiki: 8 Seiten mit Seitenleiste und Fußzeile
@@ -574,6 +370,32 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte mit Prompt 6.
 - Platzhalter (✏️ TODO) für alles, was nur das Team wissen kann: Team, Kosten, Fotos, Reflexion
 
 <sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#17-prompt--projekt-wiki-06102026)</sub>
+
+### 📝 Schritt 18 — Doku nach den Vorgaben der Lehrkraft
+
+**Anlass:** Die Vorgaben für Projektdokumentation und Präsentation lagen vor: zehn feste Kapitel, und Prompts werden nicht in der Dokumentation abgedruckt.
+
+**Ergebnis**
+- Wiki nach den zehn Kapiteln umgebaut. Neu: Funktionsbeschreibung, Verwendete Bauteile, Aufbau und Schaltplan, Sourcecode, Wichtige Codeabschnitte, Herausforderungen, Quellenverzeichnis. Planung, Kosten und Verlauf stehen jetzt im Anhang.
+- Prompts im Wortlaut aus dem Wiki entfernt, die Karten auf dieser Seite heißen jetzt „Schritt“
+- Vorschlag, wie die gesamte Abgabe und die Präsentation aussehen können
+- Nebenbei korrigiert: Am Uno ist neben D0/D1 auch A3 noch frei
+
+> [!WARNING]
+> **Offen:** mit der Lehrkraft klären, ob das Arbeitsprotokoll im Repository (enthält die Prompts im Wortlaut) als Anhang in Ordnung ist.
+
+<sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#18-prompt--projektdoku-nach-den-vorgaben-06102026)</sub>
+
+### 📝 Schritt 19 — Wiki automatisch veröffentlichen
+
+**Problem:** Die Wiki-Seiten mussten bisher als ZIP heruntergeladen und von Hand ins Wiki hochgeladen werden.
+
+**Ergebnis**
+- Die Wiki-Seiten liegen jetzt im Repository im Ordner [`wiki/`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/wiki)
+- Ein GitHub-Workflow überträgt den Ordner bei jedem Push nach `main` automatisch ins Wiki
+- Bearbeitet wird nur noch in `wiki/`, Änderungen im Wiki-Editor werden überschrieben
+
+<sub>⚙️ [`wiki.yml`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/.github/workflows/wiki.yml) · 🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#19-prompt--wiki-automatisch-veröffentlichen-06102026)</sub>
 
 ---
 

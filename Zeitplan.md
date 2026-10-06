@@ -1,4 +1,7 @@
+<!-- Diese Seite wird automatisch aus dem Ordner wiki/ im Repository erzeugt. Änderungen im Wiki-Editor werden beim nächsten Abgleich überschrieben. Bearbeiten: https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/wiki -->
 # 📅 Zeitplan
+
+<sub>Anhang</sub>
 
 Wie das Projekt geplant war und wie es tatsächlich gelaufen ist.
 
@@ -8,7 +11,7 @@ Wie das Projekt geplant war und wie es tatsächlich gelaufen ist.
 > ✏️ **TODO (Team):** Gab es zu Beginn eine Planung? Dann hier eintragen.
 > Wenn nicht, ehrlich schreiben: „Es gab keine formale Planung, wir sind
 > schrittweise vorgegangen.“ Das ist auch ein guter Punkt für die
-> [Reflexion](Fazit-und-Reflexion).
+> [Reflexion](Fazit-und-Ausblick#reflexion).
 
 | Phase | geplant bis | tatsächlich fertig |
 |---|---|---|
@@ -22,7 +25,7 @@ Wie das Projekt geplant war und wie es tatsächlich gelaufen ist.
 ## Tatsächlicher Ablauf (Ist)
 
 Rekonstruiert aus dem [Entwicklungsverlauf](Entwicklungsverlauf) und der
-Git-Historie. „P“ steht für die Nummer des Prompts im Entwicklungsverlauf.
+Git-Historie. „S“ steht für die Nummer des Arbeitsschritts im Entwicklungsverlauf.
 
 ```mermaid
 gantt
@@ -33,26 +36,26 @@ gantt
     todayMarker off
 
     section Firmware
-    Firmware und Admin-Menü (P1–P6)     :done, 2026-09-08, 2026-09-22
-    RFID-Reset (P7)                     :done, 2026-09-22, 1d
-    Bugfix Alarm (P16)                  :done, 2026-10-06, 1d
+    Firmware und Admin-Menü (S1–S6)     :done, 2026-09-08, 2026-09-22
+    RFID-Reset (S7)                     :done, 2026-09-22, 1d
+    Bugfix Alarm (S16)                  :done, 2026-10-06, 1d
 
     section Darstellung
-    README, Grafiken, 3D-Modell (P8–P9) :done, 2026-09-23, 1d
-    Gehäuse im 3D-Modell, Banner (P13–P15) :done, 2026-09-30, 1d
+    README, Grafiken, 3D-Modell (S8–S9) :done, 2026-09-23, 1d
+    Gehäuse im 3D-Modell, Banner (S13–S15) :done, 2026-09-30, 1d
 
     section Gehäuse
-    Planung und Entwurf (P10)           :done, 2026-09-23, 1d
-    Sensor-Keil (P11–P12)               :done, 2026-09-29, 1d
+    Planung und Entwurf (S10)           :done, 2026-09-23, 1d
+    Sensor-Keil (S11–S12)               :done, 2026-09-29, 1d
 
     section Dokumentation
     Repository angelegt                 :milestone, 2026-09-22, 0d
-    Projekt-Wiki (P17)                  :active, 2026-10-06, 1d
+    Projekt-Wiki (S17–S19)              :active, 2026-10-06, 1d
 ```
 
 > [!NOTE]
-> Die Prompts 1–6 sind im Protokoll nicht einzeln datiert. Laut Kopf des
-> Entwicklungsverlaufs fand die erste Sitzung am 08.09.2026 statt, Prompt 7 ist
+> Die Schritte 1–6 sind im Protokoll nicht einzeln datiert. Laut Kopf des
+> Entwicklungsverlaufs fand die erste Sitzung am 08.09.2026 statt, Schritt 7 ist
 > vom 22.09.2026. Der Balken zeigt deshalb den ganzen Zeitraum dazwischen.
 >
 > ✏️ **TODO (Team):** Falls ihr die genauen Tage noch wisst, Balken aufteilen.

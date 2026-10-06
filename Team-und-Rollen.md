@@ -1,4 +1,7 @@
+<!-- Diese Seite wird automatisch aus dem Ordner wiki/ im Repository erzeugt. Änderungen im Wiki-Editor werden beim nächsten Abgleich überschrieben. Bearbeiten: https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/wiki -->
 # 👥 Team und Rollen
+
+<sub>Anhang</sub>
 
 Wer am Projekt beteiligt war, wer welche Aufgaben übernommen hat und mit
 welchen Werkzeugen wir gearbeitet haben.

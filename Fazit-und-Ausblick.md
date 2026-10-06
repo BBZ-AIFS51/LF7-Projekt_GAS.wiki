@@ -1,10 +1,11 @@
-# 💭 Fazit und Reflexion
+<!-- Diese Seite wird automatisch aus dem Ordner wiki/ im Repository erzeugt. Änderungen im Wiki-Editor werden beim nächsten Abgleich überschrieben. Bearbeiten: https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/wiki -->
+# 9 · 💭 Fazit und Ausblick
 
-Was erreicht wurde, was wir mitnehmen und wie es weitergehen könnte.
+Was erreicht wurde, was wir gelernt haben und welche Erweiterungen denkbar sind.
 
 ## Soll/Ist-Vergleich
 
-Die Anforderungen stehen ausführlich im [Projektauftrag](Projektauftrag#anforderungen).
+Die Anforderungen stehen ausführlich in [Kapitel 2](Idee-und-Zielsetzung#anforderungen).
 
 | Bereich | Ziel | Ergebnis |
 |---|---|:---:|
@@ -13,6 +14,10 @@ Die Anforderungen stehen ausführlich im [Projektauftrag](Projektauftrag#anforde
 | **Kann** | 3D-gedrucktes Gehäuse | 🟡 entworfen, ✏️ TODO: gedruckt? |
 | **Zeit** | Abgabe bis ✏️ TODO | ✏️ TODO |
 | **Kosten** | ✏️ TODO (gab es ein Budget?) | siehe [Kosten](Kosten) |
+
+> [!NOTE]
+> ✏️ **TODO (Team):** Fazit in 2–3 Sätzen: Hat das Projekt sein Ziel erreicht?
+> Was ist das wichtigste Ergebnis?
 
 ## Reflexion
 
@@ -42,7 +47,7 @@ Die Anforderungen stehen ausführlich im [Projektauftrag](Projektauftrag#anforde
 <summary>Leitfragen</summary>
 
 - Welche Probleme haben am meisten Zeit gekostet? (z. B. die Neustarts wegen
-  des knappen Arbeitsspeichers, siehe [Umsetzung](Umsetzung#probleme-und-lösungen))
+  des knappen Arbeitsspeichers, siehe [Herausforderungen](Herausforderungen))
 - Wo seid ihr nicht weitergekommen und wie habt ihr das gelöst?
 - Was hat im Team weniger gut funktioniert?
 
@@ -88,3 +93,7 @@ Die Anforderungen stehen ausführlich im [Projektauftrag](Projektauftrag#anforde
 > - Sabotagekontakt am Gehäuse
 > - Benachrichtigung aufs Handy, z. B. mit einem WLAN-fähigen Mikrocontroller
 > - Akku als Notstrom, damit Stecker-Ziehen die Anlage nicht abschaltet
+
+---
+
+<sub>← [8 Herausforderungen](Herausforderungen) · [10 Quellenverzeichnis](Quellenverzeichnis) →</sub>

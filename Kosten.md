@@ -1,4 +1,7 @@
+<!-- Diese Seite wird automatisch aus dem Ordner wiki/ im Repository erzeugt. Änderungen im Wiki-Editor werden beim nächsten Abgleich überschrieben. Bearbeiten: https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/wiki -->
 # 💶 Kosten
+
+<sub>Anhang</sub>
 
 Alle Bauteile und Materialien mit Preis. Grundlage sind die Hardware-Tabelle
 im [README](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS#hardware) und die
@@ -73,4 +76,4 @@ pie showData
 > [!NOTE]
 > ✏️ **TODO (Team):** Wenn die Preise feststehen, das vorbereitete
 > Tortendiagramm einblenden. Es steht als Kommentar im Quelltext dieser Seite
-> (Seite bearbeiten → ganz unten).
+> (im Repository in `wiki/Kosten.md` ganz unten).
