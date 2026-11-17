@@ -1,15 +1,14 @@
 <!-- Diese Seite wird automatisch aus dem Ordner wiki/ im Repository erzeugt. Änderungen im Wiki-Editor werden beim nächsten Abgleich überschrieben. Bearbeiten: https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/wiki -->
-# 4 · 🧩 Verwendete Bauteile
+# 🧩 Verwendete Bauteile
 
-Alle Bauteile des Projekts und wofür sie eingesetzt werden. Preise und
-Bezugsquellen stehen im Anhang unter [Kosten](Kosten), die Verdrahtung in
-[Kapitel 5](Aufbau-und-Schaltplan).
+Alle Bauteile des Projekts und wofür sie eingesetzt werden. Die Verdrahtung
+steht unter [Aufbau und Schaltplan](Aufbau-und-Schaltplan).
 
 ## Elektronik
 
 | Bauteil | Typ / Kenndaten | Aufgabe im Projekt |
 |---|---|---|
-| 🧠 **Mikrocontroller** | Arduino Uno R3 (ATmega328P, 16 MHz, 32 KB Flash, **2 KB SRAM**, 1 KB EEPROM) | Das „Gehirn“: fragt alle Eingaben ab, führt den Zustandsautomaten aus und steuert Display und Buzzer. Im internen EEPROM liegen die erlaubten RFID-Karten. |
+| 🧠 **Mikrocontroller** | Arduino Uno R3, verbaut ist der baugleiche **Elegoo UNO R3** (ATmega328P, 16 MHz, 32 KB Flash, **2 KB SRAM**, 1 KB EEPROM) | Das „Gehirn“: fragt alle Eingaben ab, führt den Zustandsautomaten aus und steuert Display und Buzzer. Im internen EEPROM liegen die erlaubten RFID-Karten. |
 | ⌨️ **Tastenfeld** | 4x4-Folien-Keypad, 16 Tasten, 8 Anschlüsse (4 Reihen, 4 Spalten) | PIN-Eingabe, Bestätigen (<kbd>#</kbd>), Löschen (<kbd>*</kbd>), Admin-Menü (<kbd>A</kbd>) und RFID-Reset (<kbd>B</kbd>) |
 | 🖥️ **Display** | OLED 1,3 Zoll, 128 × 64 Pixel, monochrom, Controller **SH1106**, I²C, Adresse `0x3C` | Zeigt den Zustand als Symbol (Herz, Totenkopf, ✖), die PIN als `*`, Countdowns und das Admin-Menü |
 | 📶 **RFID-Leser** | RC522-Modul (NXP MFRC522), 13,56 MHz, SPI, **Versorgung 3,3 V** | Liest die Kennung (UID) von Karten und Schlüsselanhängern, zweiter Weg zum Scharf- und Unscharfschalten |
@@ -41,17 +40,16 @@ Bezugsquellen stehen im Anhang unter [Kosten](Kosten), die Verdrahtung in
 | Adafruit BusIO | Hilfsschicht für I²C, wird von SH110X benötigt |
 | MFRC522 | Ansteuerung des RFID-Lesers |
 | `Wire`, `SPI`, `EEPROM` | I²C-Bus, SPI-Bus und Kartenspeicher, in der Arduino IDE enthalten |
-| Keypad | nur im Test-Sketch `hardware_test`. Die Hauptfirmware scannt das Tastenfeld selbst, siehe [Kapitel 7](Wichtige-Codeabschnitte#75-tastenfeld-selbst-abfragen). |
+| Keypad | nur im Test-Sketch `hardware_test`. Die Hauptfirmware scannt das Tastenfeld selbst, siehe [Wichtige Codeabschnitte](Wichtige-Codeabschnitte#tastenfeld-selbst-abfragen). |
 
 Quellen zu allen Bauteilen und Bibliotheken: [Quellenverzeichnis](Quellenverzeichnis).
 
 ## Gehäuse
 
 Für das 3D-gedruckte Gehäuse kommen fünf Druckteile aus PLA, Schrauben und ein
-3-adriges Kabel zum Sensorteil dazu. Die vollständige Liste steht unter
-[Kosten](Kosten#gehäuse), Planung und Bauanleitung in der
+3-adriges Kabel zum Sensorteil dazu. Planung, Schraubenliste und Bauanleitung stehen in der
 [Gehäuse-Anleitung](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/gehaeuse.md).
 
 ---
 
-<sub>← [3 Funktionsbeschreibung](Funktionsbeschreibung) · [5 Aufbau und Schaltplan](Aufbau-und-Schaltplan) →</sub>
+<sub>← [Funktionsbeschreibung](Funktionsbeschreibung) · [Aufbau und Schaltplan](Aufbau-und-Schaltplan) →</sub>

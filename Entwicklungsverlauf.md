@@ -1,8 +1,6 @@
 <!-- Diese Seite wird automatisch aus dem Ordner wiki/ im Repository erzeugt. Änderungen im Wiki-Editor werden beim nächsten Abgleich überschrieben. Bearbeiten: https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/wiki -->
 # 🧭 Entwicklungsverlauf
 
-<sub>Anhang</sub>
-
 Die Firmware, das 3D-Modell und das Gehäuse sind Schritt für Schritt entstanden,
 mit dem KI-Assistenten **Claude Code** als Hilfsmittel (siehe
 [KI-Einsatz](KI-Einsatz)). Diese Seite zeigt den Verlauf als Zeitleiste: pro
@@ -14,7 +12,7 @@ dabei herauskam.
 > [MDs/entwicklungsverlauf.md](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md).
 > Unter jeder Karte führt ein Link direkt zum passenden Eintrag.
 
-| **22** | **8** | **4** | **2** |
+| **27** | **10** | **4** | **2** |
 |:---:|:---:|:---:|:---:|
 | Arbeitsschritte | Sitzungen | Fehler gefunden und behoben | Anregungen der Lehrkraft umgesetzt |
 
@@ -51,6 +49,12 @@ timeline
         28.10. : S20 Batterie an VIN, Mini-Breadboard
         03.11. : S21 Stabilere Sensor-Zapfen
                : S22 Schaltplan mit VIN
+    section Abschluss
+        10.11. : S23 Abschlussplan
+               : S24 Fotos, Quellen nach IEEE
+               : S25 Aufräumen, Wiki gekürzt
+        17.11. : S26 Fotos vom echten Aufbau
+               : S27 Tests bestanden
 ```
 
 ### Wie die Schritte aufeinander aufbauen
@@ -83,6 +87,11 @@ flowchart LR
     P20["📦 S20<br/>Batterie an VIN"]
     P21["🐞 S21<br/>Sensor-Zapfen"]
     P22["📝 S22<br/>Schaltplan VIN"]
+    P23["📝 S23<br/>Abschlussplan"]
+    P24["📝 S24<br/>Fotos, Quellen"]
+    P25["📝 S25<br/>Aufräumen"]
+    P26["📝 S26<br/>Fotos"]
+    P27["📝 S27<br/>Tests"]
 
     P1 -- "Test am Gerät" --> P2 -- "zu wenig SRAM" --> P4
     P1 -. "Lehrkraft" .-> P5 --> P6
@@ -98,6 +107,8 @@ flowchart LR
     P3 --> P17
     P17 -. "Lehrkraft" .-> P18
     P18 --> P19
+    P18 -. "Termine" .-> P23
+    P23 --> P24 --> P25 --> P26 --> P27
 
     classDef fw fill:#d0e7ff,stroke:#0969da,color:#0a3069
     classDef bug fill:#ffd8d3,stroke:#cf222e,color:#82071e
@@ -110,7 +121,7 @@ flowchart LR
     class P5 info
     class P8,P9,P13,P14,P15 vis
     class P10,P11,P12,P20 box
-    class P3,P17,P18,P19,P22 doc
+    class P3,P17,P18,P19,P22,P23,P24,P25,P26,P27 doc
 ```
 
 <sub>Durchgezogene Pfeile: Ergebnis führt direkt zum nächsten Schritt · gestrichelt: Anregung der Lehrkraft</sub>
@@ -128,7 +139,7 @@ flowchart LR
 | 💡 | Erklärung / Wissen | 5 |
 | 🎨 | Darstellung (README, 3D-Modell, Grafiken) | 8, 9, 13, 14, 15 |
 | 📦 | Gehäuse | 10, 11, 12, 20 |
-| 📝 | Dokumentation | 3, 17, 18, 19, 22 |
+| 📝 | Dokumentation | 3, 17, 18, 19, 22, 23, 24, 25, 26, 27 |
 
 </td>
 <td width="45%">
@@ -140,7 +151,7 @@ pie
     "Erklärung" : 1
     "Darstellung" : 5
     "Gehäuse" : 4
-    "Dokumentation" : 5
+    "Dokumentation" : 10
 ```
 
 </td>
@@ -391,8 +402,8 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte in Schritt 6.
 - Vorschlag, wie die gesamte Abgabe und die Präsentation aussehen können
 - Nebenbei korrigiert: Am Uno ist neben D0/D1 auch A3 noch frei
 
-> [!WARNING]
-> **Offen:** mit der Lehrkraft klären, ob das Arbeitsprotokoll im Repository (enthält die Prompts im Wortlaut) als Anhang in Ordnung ist.
+> [!NOTE]
+> **Geklärt am 10.11.2026:** Das Arbeitsprotokoll darf im Repository bleiben, kommt aber nicht in die Dokumentation.
 
 <sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#18-prompt--projektdoku-nach-den-vorgaben-06102026)</sub>
 
@@ -443,8 +454,8 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte in Schritt 6.
 
 <p align="center"><img src="https://raw.githubusercontent.com/BBZ-AIFS51/LF7-Projekt_GAS/main/Gehaeuse/bilder/druckplatte.png" alt="Druckplatte mit der neuen Sensor-Frontplatte" width="85%"></p>
 
-> [!WARNING]
-> **Offen:** Die Sensor-Frontplatte muss neu gedruckt und mit dem Sensor getestet werden.
+> [!NOTE]
+> **Erledigt:** Die neue Frontplatte ist gedruckt und mit dem Sensor eingebaut (Stand 10.11.2026).
 
 <sub>📄 [`sensor_front.stl`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/Gehaeuse/stl/sensor_front.stl) · 🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#21-prompt--schraubzapfen-am-sensorteil-brechen-ab-03112026)</sub>
 
@@ -463,6 +474,94 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte in Schritt 6.
 > **Offen:** Das Cirkit-Projekt selbst zeigt noch den alten Stand. Ein neuer Export von dort würde die Änderung überschreiben.
 
 <sub>📄 [`SCHALTPLAN.svg`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/Schaltplan/SCHALTPLAN.svg) · 🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#22-prompt--batterie-im-schaltplan-an-vin-03112026)</sub>
+
+---
+
+## 📆 10.11.2026 · Abschluss planen
+
+### 📝 Schritt 23 — Abschlussplan
+
+**Anlass:** Die Termine stehen fest: Abgabe der Präsentation am 24.11., Vorträge ab 01.12., Abgabe der Dokumentation am 15.12.2026.
+
+**Ergebnis**
+- Ein Plan für alles, was bis zur Abgabe noch fehlt, in sechs Phasen: klären, Gerät fertig und getestet, Code-Freeze, Doku fertig, Präsentation, Proben, Abschluss
+- **Roter Faden:** Erst wird das Gerät fertig, dann die Doku, und erst daraus die Präsentation. Sie folgt denselben Kapiteln wie die Doku.
+- Die Präsentation wird neu gebaut, als letzter großer Schritt.
+- Für jede offene Stelle steht fest, ob das Team, die KI oder die Lehrkraft gefragt ist
+- Abgabeform geklärt: Abgegeben wird der Link aufs öffentliche Repository, die Doku darin als PDF (aus diesem Wiki erzeugt), die Präsentation als HTML-Datei. Das Arbeitsprotokoll mit den Prompts bleibt im Repository, kommt aber nicht ins PDF. Abgabetermine im Wiki eingetragen.
+
+> [!NOTE]
+> **Geklärt in Schritt 24:** Präsentation am 01.12.2026 (Annahme), Zitierweise IEEE.
+>
+> **Geändert in Schritt 25:** Die Doku wird als Word-Dokument geschrieben und am Ende als PDF abgegeben, nicht mehr aus diesem Wiki erzeugt.
+
+<sub>📄 [`abschlussplan.md`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/abschlussplan.md) · 🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#23-prompt--abschlussplan-10112026)</sub>
+
+### 📝 Schritt 24 — Fotos, Quellen nach IEEE, Stand des Gehäuses
+
+**Anlass:** Die offenen Fragen aus dem Abschlussplan sind beantwortet (Termin, Dauer, Zitierweise), und das Gehäuse ist verkabelt und verschraubt.
+
+**Ergebnis**
+- Präsentation: insgesamt mindestens 15 Minuten, angenommener Termin 01.12.2026
+- Das [Quellenverzeichnis](Quellenverzeichnis) folgt jetzt der Zitierweise **IEEE**, wie an Hochschulen üblich
+- Neuer Ordner [`Fotos/`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/Fotos) mit einer Liste der Fotos, die für die Dokumentation noch fehlen
+- Die stabileren Schraubpunkte aus Schritt 21 stehen jetzt auch unter [Herausforderungen](Herausforderungen#schraubpunkte-am-sensordeckel-brechen-ab)
+
+> [!WARNING]
+> **Offen:** Fotos, der Test mit Batterie und die Montage auf der Holzplatte.
+
+<sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#24-prompt--phase-0-abgeschlossen-fotos-quellen-nach-ieee-10112026)</sub>
+
+### 📝 Schritt 25 — Aufräumen, Wiki als Projekt-Wiki
+
+**Anlass:** Die Doku für die Abgabe wird als Word-Dokument geschrieben, nicht mehr aus dem Wiki erzeugt. Damit beginnt Phase 2 des Abschlussplans: Code-Freeze vorbereiten und das Repository aufräumen, weil es komplett abgegeben wird.
+
+**Ergebnis**
+- Fehlerton bleibt bei **2 s** (`ERROR_TONE_MS`), zwei Kommentare in der Firmware, die noch „3 s“ sagten, korrigiert
+- Alte Sicherung `alarm_system.ino.bak` gelöscht, Gehäusebild `druckplatte.png` von 488 auf 159 kB verkleinert
+- [`MDs/aufbau.md`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/aufbau.md) neu geschrieben: Bauteile, Pin-Belegung, Stromverteilung und Hinweise auf dem Stand des fertigen Geräts
+- Wiki gekürzt: Die Seiten Team und Rollen, Zeitplan, Kosten, Fazit und Ausblick sowie Sourcecode sind raus, ebenso alle Platzhalter und die Kapitelnummern der Abgabe-Vorgabe. Die Konstanten aus „Sourcecode“ stehen jetzt unter [Wichtige Codeabschnitte](Wichtige-Codeabschnitte#einstellungen-im-code).
+- README: Status des Gehäuses ergänzt, Beschreibung des Wikis angepasst
+
+> [!WARNING]
+> **Offen:** Fotos, Tests am Gerät, Montage auf der Holzplatte. Das Word-Dokument wird in Phase 3 angelegt.
+
+<sub>📄 [`aufbau.md`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/aufbau.md) · 🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#25-prompt--phase-2-aufräumen-wiki-gekürzt-word-statt-wiki-pdf-10112026)</sub>
+
+## 📆 17.11.2026 · Fotos vom echten Aufbau
+
+### 📝 Schritt 26 — Fotos vom echten Aufbau
+
+**Anlass:** Das Gerät ist eingebaut und verkabelt, die Fotos für Dokumentation und Präsentation sind gemacht. Die Montage auf der Holzplatte muss warten, die Holzlatten fehlen noch.
+
+**Ergebnis**
+- Sieben Fotos im Ordner [`Fotos/`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/Fotos): erster Aufbau auf dem Breadboard, Bedienteil offen und von vorne, Sensorteil offen, Druck und ein misslungener Druck
+- Alle verkleinert und ohne Metadaten, weil das Repository öffentlich ist
+- Eingebaut auf der Startseite, unter [Aufbau und Schaltplan](Aufbau-und-Schaltplan#der-echte-aufbau), [Projektphasen](Projektphasen#5--gehäuse) und [Herausforderungen](Herausforderungen#schraubpunkte-am-sensordeckel-brechen-ab)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BBZ-AIFS51/LF7-Projekt_GAS/main/Fotos/aufbau_offen.jpg" alt="Bedienteil offen und fertig verkabelt" width="35%">
+</p>
+
+> [!WARNING]
+> **Offen:** Montage auf der Holzplatte (Holzlatten fehlen), Tests am Gerät.
+
+<sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#26-prompt--fotos-vom-echten-aufbau-17112026)</sub>
+
+### 📝 Schritt 27 — Tests am fertigen Gerät bestanden
+
+**Anlass:** Alle Funktionen wurden am eingebauten Gerät über USB getestet, und die Angaben zu Board und Drucker standen noch aus.
+
+**Ergebnis**
+- Tests T1–T9 bestanden: Scharfschalten mit PIN und Karte, Alarm, Alarm beenden, Fehleingaben im Alarm, 3 Fehlversuche, Admin-Menü, RFID-Reset
+- Freier Arbeitsspeicher beim Start: **252 Byte**. Weniger als die alte Schätzung (~320), weil RFID-Leser und Admin-Menü danach dazukamen, aber stabil
+- Der RFID-Leser ist ein Nachbau und meldet die Version `0xB2` statt `0x91`/`0x92`. Die Firmware akzeptiert das, die Doku sagt es jetzt auch
+- Verbaut ist ein **Elegoo UNO R3** (baugleich), gedruckt wurde auf dem **Snapmaker Artisan** der Berufsschule mit dem Slicer **Snapmaker Luban**, beides im [Quellenverzeichnis](Quellenverzeichnis#werkzeuge)
+
+> [!WARNING]
+> **Offen:** Laufzeit mit Batterie (T10), Montage auf der Holzplatte.
+
+<sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#27-prompt--tests-t1t9-bestanden-board-und-drucker-17112026)</sub>
 
 ---
 

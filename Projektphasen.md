@@ -1,11 +1,9 @@
 <!-- Diese Seite wird automatisch aus dem Ordner wiki/ im Repository erzeugt. Änderungen im Wiki-Editor werden beim nächsten Abgleich überschrieben. Bearbeiten: https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/wiki -->
 # 🔧 Projektphasen
 
-<sub>Anhang</sub>
-
 In welchen Phasen das Projekt entstanden ist, und was noch offen ist. Wie die
-Anlage funktioniert, steht in [Kapitel 3](Funktionsbeschreibung), die Probleme
-und Lösungen in [Kapitel 8](Herausforderungen).
+Anlage funktioniert, steht in der [Funktionsbeschreibung](Funktionsbeschreibung), die Probleme
+und Lösungen unter [Herausforderungen](Herausforderungen).
 
 ## 1 · Hardware-Aufbau und Bring-up
 
@@ -15,9 +13,10 @@ einzeln geprüft: OLED, Keypad, Buzzer und Bewegungsmelder. Dabei hat sich
 herausgestellt, dass das Display einen **SH1106**-Controller hat und nicht den
 weit verbreiteten SSD1306.
 
-> [!NOTE]
-> ✏️ **TODO (Team):** Foto vom Breadboard-Aufbau einfügen und 1–2 Sätze dazu,
-> wie der Aufbau gelaufen ist (z. B. was zuerst nicht funktioniert hat).
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BBZ-AIFS51/LF7-Projekt_GAS/main/Fotos/aufbau_breadboard.jpg" alt="Erster Versuchsaufbau auf dem großen Breadboard mit Uno, Keypad, OLED, Buzzer und Bewegungsmelder" width="40%"><br>
+  <sub>Erster Versuchsaufbau auf dem großen Breadboard, noch ohne RFID-Leser</sub>
+</p>
 
 ## 2 · Firmware-Grundfunktion
 
@@ -78,14 +77,36 @@ Hohlstecker außen am Gehäuse hängen würde. Sie sitzt jetzt innen und speist 
 Uno über VIN, verteilt wird über ein Mini-Breadboard
 ([Schritt 20](Entwicklungsverlauf#-schritt-20--batterie-an-vin-und-mini-breadboard)).
 
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BBZ-AIFS51/LF7-Projekt_GAS/main/Fotos/druck.jpg" alt="Deckel des Bedienteils und Kleinteile im 3D-Drucker"><br><sub>Deckel des Bedienteils und Kleinteile im Druck</sub></td>
+    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/BBZ-AIFS51/LF7-Projekt_GAS/main/Fotos/druck_misslungen.jpg" alt="Misslungener Druck mit Filamentsalat auf dem Druckbett"><br><sub>Misslungen: Frontplatte und Sensorteil im Filamentsalat</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/BBZ-AIFS51/LF7-Projekt_GAS/main/Fotos/gehaeuse_innen.jpg" alt="Gedrucktes Rückteil mit Arduino Uno und Mini-Breadboard"><br><sub>Erste Anprobe: Uno und Mini-Breadboard im Rückteil</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/BBZ-AIFS51/LF7-Projekt_GAS/main/Fotos/aufbau_offen.jpg" alt="Bedienteil offen und fertig verkabelt"><br><sub>Fertig verkabelt (10.11.2026)</sub></td>
+  </tr>
+</table>
+
+Gedruckt wurde auf dem **Snapmaker Artisan** der Berufsschule [26], von dessen
+Druckkopf nur die rechte Düse funktioniert. Die Druckdateien entstanden mit dem
+Slicer **Snapmaker Luban** [25]. Ein Druck mit der Frontplatte des Bedienteils
+und allen Teilen des Sensorteils ist ohne erkennbaren Grund misslungen und
+musste wiederholt werden.
+
+Am 10.11.2026 waren beide Teile verkabelt und verschraubt. Beim ersten Druck
+sind die Schraubpunkte für den Bewegungsmelder am Deckel des Sensorteils
+abgebrochen. Sie wurden verstärkt und der Deckel neu gedruckt, siehe
+[Herausforderungen](Herausforderungen#schraubpunkte-am-sensordeckel-brechen-ab).
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/BBZ-AIFS51/LF7-Projekt_GAS/main/wiki/images/gehaeuse_innen.jpg" alt="Gedrucktes Rückteil mit Arduino Uno und Mini-Breadboard" width="40%"><br>
-  <sub>Gedrucktes Rückteil mit Uno und Mini-Breadboard</sub>
+  <img src="https://raw.githubusercontent.com/BBZ-AIFS51/LF7-Projekt_GAS/main/Fotos/geraet_vorne.jpg" alt="Fertiges Bedienteil von vorne, auf dem Display das Herz" width="40%"><br>
+  <sub>Das fertige Bedienteil, Anlage unscharf (Herz)</sub>
 </p>
 
-> [!NOTE]
-> ✏️ **TODO (Team):** Was hat beim Druck oder Zusammenbau nicht gepasst? Foto
-> vom fertigen Gerät ergänzen.
+Als Nächstes werden beide Teile auf eine Holzplatte montiert, die für die
+Vorführung die Wand mit der Tür darstellt. Dafür fehlen noch die Holzlatten
+(Stand 17.11.2026).
 
 ## 6 · Präsentation im Repository
 
@@ -110,14 +131,13 @@ abbrach. Jetzt wird eine falsche Eingabe im Alarm ignoriert.
 
 ## Stand und offene Punkte
 
-> [!NOTE]
-> ✏️ **TODO (Team):** Liste aktuell halten.
-
-- [x] Alle Muss-Anforderungen umgesetzt, siehe [Kapitel 2](Idee-und-Zielsetzung#anforderungen)
-- [ ] Bugfix aus Schritt 16 am echten Aufbau getestet
-- [ ] Freier SRAM nach dem Entfernen der Keypad-Library gemessen: ✏️ TODO Byte (erwartet ~320)
-- [ ] RFID-Reset (<kbd>B</kbd>) mit absichtlich getrenntem Leser getestet
-- [ ] Gehäusemaße am echten Aufbau nachgemessen
+- [x] Alle Muss-Anforderungen umgesetzt, siehe [Idee und Zielsetzung](Idee-und-Zielsetzung#anforderungen)
+- [x] Alle Funktionen am fertigen Gerät getestet (17.11.2026): Scharfschalten mit PIN und Karte, Alarm, Alarm beenden, 3 Fehlversuche, Admin-Menü
+- [x] Bugfix aus Schritt 16 am echten Aufbau getestet
+- [x] Freier SRAM gemessen: **252 Byte** beim Start
+- [x] RFID-Reset (<kbd>B</kbd>) mit absichtlich getrenntem Leser getestet
+- [x] Alle Module passen ins gedruckte Gehäuse (eingebaut am 10.11.2026)
 - [x] Gehäuse gedruckt
-- [ ] Gehäuse montiert, nach dem Steckplan verkabelt und getestet
+- [x] Gehäuse nach dem Steckplan verkabelt und verschraubt (10.11.2026)
+- [ ] Gehäuse auf der Holzplatte montiert und getestet
 - [ ] Laufzeit mit 9-V-Batterie gemessen
