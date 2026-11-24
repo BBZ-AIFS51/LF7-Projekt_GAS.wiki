@@ -12,7 +12,7 @@ dabei herauskam.
 > [MDs/entwicklungsverlauf.md](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md).
 > Unter jeder Karte führt ein Link direkt zum passenden Eintrag.
 
-| **29** | **10** | **4** | **2** |
+| **34** | **11** | **4** | **2** |
 |:---:|:---:|:---:|:---:|
 | Arbeitsschritte | Sitzungen | Fehler gefunden und behoben | Anregungen der Lehrkraft umgesetzt |
 
@@ -57,6 +57,11 @@ timeline
                : S27 Tests bestanden
                : S28 Alarm verlängern
                : S29 Beispiel-PINs im Code
+        24.11. : S30 Platte und Batterie gestrichen
+               : S31 Projektdokumentation
+               : S32 Präsentation
+               : S33 Nur Stichpunkte
+               : S34 Vortragsversion
 ```
 
 ### Wie die Schritte aufeinander aufbauen
@@ -96,6 +101,11 @@ flowchart LR
     P27["📝 S27<br/>Tests"]
     P28["💻 S28<br/>Alarm verlängern"]
     P29["📝 S29<br/>Beispiel-PINs"]
+    P30["📝 S30<br/>ohne Platte"]
+    P31["📝 S31<br/>Doku in Word"]
+    P32["🎨 S32<br/>Präsentation"]
+    P33["🎨 S33<br/>Stichpunkte"]
+    P34["🎨 S34<br/>Vortragsversion"]
 
     P1 -- "Test am Gerät" --> P2 -- "zu wenig SRAM" --> P4
     P1 -. "Lehrkraft" .-> P5 --> P6
@@ -115,6 +125,8 @@ flowchart LR
     P23 --> P24 --> P25 --> P26 --> P27
     P16 --> P28
     P27 -- "Test am Gerät" --> P28 --> P29
+    P27 --> P30 --> P31 --> P32 --> P33 --> P34
+    P13 --> P32
 
     classDef fw fill:#d0e7ff,stroke:#0969da,color:#0a3069
     classDef bug fill:#ffd8d3,stroke:#cf222e,color:#82071e
@@ -125,9 +137,9 @@ flowchart LR
     class P1,P6,P7,P28 fw
     class P2,P4,P16,P21 bug
     class P5 info
-    class P8,P9,P13,P14,P15 vis
+    class P8,P9,P13,P14,P15,P32,P33,P34 vis
     class P10,P11,P12,P20 box
-    class P3,P17,P18,P19,P22,P23,P24,P25,P26,P27,P29 doc
+    class P3,P17,P18,P19,P22,P23,P24,P25,P26,P27,P29,P30,P31 doc
 ```
 
 <sub>Durchgezogene Pfeile: Ergebnis führt direkt zum nächsten Schritt · gestrichelt: Anregung der Lehrkraft</sub>
@@ -143,9 +155,9 @@ flowchart LR
 | 💻 | Firmware-Funktionen | 1, 6, 7, 28 |
 | 🐞 | Fehlerbehebung | 2, 4, 16, 21 |
 | 💡 | Erklärung / Wissen | 5 |
-| 🎨 | Darstellung (README, 3D-Modell, Grafiken) | 8, 9, 13, 14, 15 |
+| 🎨 | Darstellung (README, 3D-Modell, Grafiken, Präsentation) | 8, 9, 13, 14, 15, 32, 33, 34 |
 | 📦 | Gehäuse | 10, 11, 12, 20 |
-| 📝 | Dokumentation | 3, 17, 18, 19, 22, 23, 24, 25, 26, 27, 29 |
+| 📝 | Dokumentation | 3, 17, 18, 19, 22, 23, 24, 25, 26, 27, 29, 30, 31 |
 
 </td>
 <td width="45%">
@@ -155,9 +167,9 @@ pie
     "Firmware" : 4
     "Fehlerbehebung" : 4
     "Erklärung" : 1
-    "Darstellung" : 5
+    "Darstellung" : 8
     "Gehäuse" : 4
-    "Dokumentation" : 11
+    "Dokumentation" : 13
 ```
 
 </td>
@@ -592,6 +604,81 @@ Bewusst nur erklärt, nicht umgesetzt. Die Umsetzung folgte in Schritt 6.
 - Der Stand mit Schritt 28 und 29 ist auf `main` übernommen
 
 <sub>📄 [`alarm_system.ino`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/Code/alarm_system/alarm_system.ino) · 🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#29-prompt--beispielwerte-statt-echter-pins-alles-auf-main-17112026)</sub>
+
+## 📆 24.11.2026 · Ohne Platte und Batterie
+
+### 📝 Schritt 30 — Holzplatte und Batterie gestrichen
+
+**Anlass:** Bis kurz vor der Präsentation sind weder die Holzlatten für die Montage noch eine 9-V-Batterie gekommen. Das Gerät funktioniert aber vollständig.
+
+**Ergebnis**
+- Die Montage auf der Holzplatte ist gestrichen. Für Deckblatt und Präsentation nehmen wir das Foto vom Bedienteil von vorne
+- Die Laufzeit mit Batterie ist nicht gemessen, sondern **geschätzt: 3–5 Stunden** (etwa 100 mA aus einem 9-V-Block mit 400–500 mAh). Getestet und vorgeführt wird über USB
+- Statt eines eigenen Demo-Videos gibt es Videos vom Gerät auf dem Handy, falls die Live-Demo ausfällt
+
+<sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#30-prompt--holzplatte-batterie-und-video-gestrichen-24112026)</sub>
+
+### 📝 Schritt 31 — Projektdokumentation als Word-Dokument
+
+**Anlass:** Die Projektdokumentation wird als Word-Dokument geschrieben und als PDF abgegeben. Laut Lehrkraft soll sie etwa 10 Seiten haben, wir wollten höchstens 15.
+
+**Ergebnis**
+- Aus drei Stilvorschlägen haben wir einen schlichten, technischen Stil ausgewählt: Calibri, Blau als Akzentfarbe, Tabellen und Codekästen
+- Die Startfassung hat 14 Seiten mit den zehn Kapiteln in der Reihenfolge der Vorgabe. Die Texte kommen aus diesem Wiki, gekürzt und ohne Prompts
+- Was nur wir wissen können, ist gelb markiert, zum Beispiel unsere Reflexion, die wir ohne KI schreiben
+- Beim Lesen der Vorgabe ist aufgefallen, dass die Präsentation mindestens 10 Minuten pro Person dauern muss, also 20 Minuten statt der bisher geplanten 15
+
+<sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#31-prompt--startfassung-der-projektdokumentation-24112026)</sub>
+
+### 🎨 Schritt 32 — Präsentation mit 3D-Modell
+
+**Anlass:** Am 24.11. war die Präsentation abzugeben, als eine HTML-Datei, die ohne Internet läuft. Sie sollte dieselbe Geschichte wie die Doku erzählen, und das Gerät sollte als 3D-Modell immer im Bild sein.
+
+**Ergebnis**
+- 34 Folien in der Reihenfolge der Vorgabe, oben links das Kapitel der Doku, oben rechts, wer spricht. Jan übernimmt Idee, Funktion, den ersten Code-Teil und die Firmware-Probleme, Hugo Bauteile, Aufbau, den zweiten Code-Teil, Hardware und Gehäuse und das Fazit
+- Neues, detailliertes 3D-Modell auf schwarzem Hintergrund: Alle Bauteile sind nachgebaut, das Gehäuse kommt aus unseren STL-Dateien. Bei den Bauteilen fliegt Teil für Teil ins Bild, bei der Pin-Zuordnung wachsen die Kabel pro Bus, beim Gehäuse schließt sich der Deckel
+- Bei den Herausforderungen führt eine Zeitleiste von September bis heute durch das Projekt, das Modell baut sich dabei in der echten Reihenfolge auf
+- Jede Folie ist auch ohne Animation verständlich, Notizen mit Stoppuhr helfen beim Proben
+- Eine einzige Datei mit allen Schriften, Fotos und dem Modell, läuft per Doppelklick
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BBZ-AIFS51/LF7-Projekt_GAS/main/praesentation/vorschau.jpg" alt="Folie aus der Präsentation: Pin-Zuordnung neben dem 3D-Modell mit farbigen Kabeln" width="70%">
+</p>
+
+> [!WARNING]
+> **Offen:** Folien mit dem Word-Dokument abgleichen, eigene Stellen füllen, am Beamer testen.
+
+<sub>📁 [`praesentation/`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/praesentation) · 🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#32-prompt--präsentation-als-html-mit-3d-modell-24112026)</sub>
+
+### 🎨 Schritt 33 — Folien nur mit Stichpunkten
+
+**Anlass:** Auf den Folien stand noch zu viel Text in ganzen Sätzen. Für eine Präsentation sollten es Stichpunkte in einer Schrift sein, die man auch hinten im Raum lesen kann.
+
+**Ergebnis**
+- Auf allen 34 Folien nur noch Stichpunkte, Tabellen und Code. Was wegfiel, steht in den Sprechernotizen
+- Schrift deutlich größer, zwei Code-Ausschnitte gekürzt, damit sie größer werden
+- Kritische Durchsicht aller Folien: kleine Fehler behoben, zum Beispiel zwei Klicks für eine Zeile und ein abgeschnittenes Modell. Beim Bewegungsmelder dreht sich das Sensorteil im Modell jetzt sichtbar auf den 60°-Keil
+- Selbstbewertung: Note 2+. Stark bei Vorgaben, rotem Faden und Gestaltung. Schwächer: viele Folien für die Zeit, etwas kleiner Code auf vier Folien, Test am Beamer steht noch aus
+
+> [!WARNING]
+> **Offen:** Fazit und Reflexion in eigenen Worten, Probe mit Stoppuhr, Test am Beamer.
+
+<sub>🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#33-prompt--folien-nur-mit-stichpunkten-selbstkritik-24112026)</sub>
+
+### 🎨 Schritt 34 — Vortragsversion mit Referentenansicht
+
+**Anlass:** Zum Vortragen wollten wir wie bei PowerPoint ein zweites Fenster mit aktueller und nächster Folie und mit Sprechernotizen. Den Arduino-Code haben wir nicht selbst geschrieben, deshalb sollten die Notizen gerade die Code-Folien gut erklären.
+
+**Ergebnis**
+- Zwei Dateien: `Praesentation_GAS.html` zur Abgabe ohne Notizen, `Praesentation_GAS_Vortrag.html` zum Vortragen
+- Taste P öffnet die Referentenansicht: aktuelle Folie mit dem 3D-Modell, nächster Klick, Notizen, Stoppuhr mit Zielzeit, Uhrzeit, Sprung-Liste. Gesteuert wird aus beiden Fenstern, auch mit Presenter
+- Sprechernotizen zu allen 34 Folien, in gesprochener Sprache für unsere Klasse. Code-Folien mit „So erklärt ihr es“, „Zeile für Zeile“ und „Falls jemand fragt“
+- Eigene Erfahrungen und Reflexion bleiben als Platzhalter für uns
+
+> [!WARNING]
+> **Offen:** Code mit den Notizen lernen und frei erklären, Platzhalter füllen, Test am Beamer.
+
+<sub>📁 [`praesentation/`](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/tree/main/praesentation) · 🔗 [Vollständiger Eintrag](https://github.com/BBZ-AIFS51/LF7-Projekt_GAS/blob/main/MDs/entwicklungsverlauf.md#34-prompt--vortragsversion-mit-referentenansicht-und-sprechernotizen-24112026)</sub>
 
 ---
 
